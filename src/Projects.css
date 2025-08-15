@@ -1,0 +1,8 @@
+.projects-container {
+    display: flex;             /* puts them side-by-side */
+    flex-wrap: wrap;           /* lets them wrap on smaller screens */
+    gap: 20px;                  /* spacing between cards */
+    justify-content: center;   /* centers them horizontally */
+    padding: 20px;
+  }
+  
